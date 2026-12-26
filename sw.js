@@ -2,7 +2,7 @@
 // The engine never changes under the same file name, so it is served from the saved copy.
 const CACHE = 'chesscoach-1';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'core.js', 'coach.js', 'store.js', 'sources.js', 'engine.js', 'openings.json', 'manifest.webmanifest', 'lib/chess.js',
-  'engine/stockfish-19-lite-single.js', 'engine/stockfish-19-lite-single.wasm', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
+  'engine/stockfish-19-lite-single.js', 'engine/stockfish-19-lite-single.wasm', 'icons/logo.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
   ...['w', 'b'].flatMap(c => [...'KQRBNP'].map(p => `pieces/${c}${p}.svg`))];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('chesscoach-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));

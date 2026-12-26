@@ -37,4 +37,4 @@ New games are fetched each time the app opens. Analysis only runs while the app 
 ## Licences
 
 Stockfish 19 Lite by nmrugg is GPL-3.0 (`engine/stockfish.COPYING.txt`, source: https://github.com/nmrugg/stockfish.js).
-Pieces by Colin M.L. Burnett, GPL-2.0+. chess.js is BSD-2-Clause. Opening names from lichess-org/chess-openings, CC0.
+Pieces by Colin M.L. Burnett, GPL-2.0+ (the logo's knight is based on his). chess.js is BSD-2-Clause. Opening names from lichess-org/chess-openings, CC0.
